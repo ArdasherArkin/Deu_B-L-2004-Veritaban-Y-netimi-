@@ -1,0 +1,11 @@
+C:\Users\xzemt\OneDrive\DeuStudentDb\Student.Domain\bin\Debug\net10.0\Student.Domain.deps.json
+C:\Users\xzemt\OneDrive\DeuStudentDb\Student.Domain\bin\Debug\net10.0\Student.Domain.dll
+C:\Users\xzemt\OneDrive\DeuStudentDb\Student.Domain\bin\Debug\net10.0\Student.Domain.pdb
+C:\Users\xzemt\OneDrive\DeuStudentDb\Student.Domain\obj\Debug\net10.0\Student.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\xzemt\OneDrive\DeuStudentDb\Student.Domain\obj\Debug\net10.0\Student.Domain.AssemblyInfoInputs.cache
+C:\Users\xzemt\OneDrive\DeuStudentDb\Student.Domain\obj\Debug\net10.0\Student.Domain.AssemblyInfo.cs
+C:\Users\xzemt\OneDrive\DeuStudentDb\Student.Domain\obj\Debug\net10.0\Student.Domain.csproj.CoreCompileInputs.cache
+C:\Users\xzemt\OneDrive\DeuStudentDb\Student.Domain\obj\Debug\net10.0\Student.Domain.dll
+C:\Users\xzemt\OneDrive\DeuStudentDb\Student.Domain\obj\Debug\net10.0\refint\Student.Domain.dll
+C:\Users\xzemt\OneDrive\DeuStudentDb\Student.Domain\obj\Debug\net10.0\Student.Domain.pdb
+C:\Users\xzemt\OneDrive\DeuStudentDb\Student.Domain\obj\Debug\net10.0\ref\Student.Domain.dll
